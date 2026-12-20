@@ -93,7 +93,7 @@ photos before publishing release assets; signed image URLs remain only in the
 git-ignored photo cache. See the scripts README for command options.
 
 The **2026苏州太湖10K精英赛** gallery (December 20, 2026) includes reviewed
-RunnerBar (120 photos, 7 videos) and QueenRun/PhotoPlus (9 photos) media hosted
+RunnerBar (120 photos, 7 videos) and QueenRun/PhotoPlus (11 photos) media hosted
 in release assets, with the route linked to
 [Strava activity 21406296423](https://www.strava.com/activities/21406296423).
 
