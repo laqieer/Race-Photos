@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "host": "github-release-assets",
+  "release_tag": "media-2026-photoplus-7ed746605d",
+  "race": "2026苏州太湖10K精英赛",
+  "source": "photoplus",
+  "items": [
+    {
+      "name": "2P6A7572.JPG",
+      "url": "https://github.com/laqieer/Race-Photos/releases/download/media-2026-photoplus-7ed746605d/2P6A7572.JPG",
+      "timestamp": "2026-12-20 08:38:21"
+    },
+    {
+      "name": "2P6A7573.JPG",
+      "url": "https://github.com/laqieer/Race-Photos/releases/download/media-2026-photoplus-7ed746605d/2P6A7573.JPG",
+      "timestamp": "2026-12-20 08:38:21"
+    },
+    {
+      "name": "_DSC0745.jpg",
+      "url": "https://github.com/laqieer/Race-Photos/releases/download/media-2026-photoplus-7ed746605d/_DSC0745.jpg",
+      "timestamp": "2026-12-20 08:18:05"
+    },
+    {
+      "name": "_HBT3156.JPG",
+      "url": "https://github.com/laqieer/Race-Photos/releases/download/media-2026-photoplus-7ed746605d/_HBT3156.JPG",
+      "timestamp": "2026-12-20 08:39:46"
+    },
+    {
+      "name": "DSC01710.JPG",
+      "url": "https://github.com/laqieer/Race-Photos/releases/download/media-2026-photoplus-7ed746605d/DSC01710.JPG",
+      "timestamp": "2026-12-20 08:13:00"
+    },
+    {
+      "name": "DSC08933.JPG",
+      "url": "https://github.com/laqieer/Race-Photos/releases/download/media-2026-photoplus-7ed746605d/DSC08933.JPG",
+      "timestamp": "2026-12-20 07:50:20"
+    },
+    {
+      "name": "DSC08937.JPG",
+      "url": "https://github.com/laqieer/Race-Photos/releases/download/media-2026-photoplus-7ed746605d/DSC08937.JPG",
+      "timestamp": "2026-12-20 07:50:47"
+    },
+    {
+      "name": "DSC08962.JPG",
+      "url": "https://github.com/laqieer/Race-Photos/releases/download/media-2026-photoplus-7ed746605d/DSC08962.JPG",
+      "timestamp": "2026-12-20 07:54:05"
+    },
+    {
+      "name": "DSC09014.JPG",
+      "url": "https://github.com/laqieer/Race-Photos/releases/download/media-2026-photoplus-7ed746605d/DSC09014.JPG",
+      "timestamp": "2026-12-20 07:57:13"
+    }
+  ]
+}
